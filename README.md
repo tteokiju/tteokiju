@@ -24,10 +24,10 @@ I love turning ideas into code, especially when it involves gaming and arts.
      This shows visitors you're actively growing.             -->
 ## What I'm up to
 
-- 🔨 Building → [current project or idea]
-- 📖 Learning → [language, framework, or concept]
-- 🤝 Open to → [internships / collaborations / open source]
-- 🎯 Goal this year → [your 2025 goal, e.g. land my first internship]
+- 🔨 Building → An indie game
+- 📖 Learning → Java
+- 🤝 Open to → internships and collaborations
+- 🎯 Goal this year → accomplish my first passion project
 
 ---
 
@@ -69,10 +69,10 @@ Who is it for? What was the hardest part to build?]
 
 ```
 const [yourName] = {
-  pronouns:    "[he/him | she/her | they/them]",
-  university:  "[University Name]",
-  loves:       ["coding", "[hobby]", "[hobby]"],
-  currentMood: "[your current mood or status]",
+  pronouns:    "she/her",
+  university:  "Angeles University Foundation",
+  loves:       ["coding", "gaming", "graphic design"],
+  currentMood: "busy",
   askMeAbout:  ["[topic]", "[topic]", "[topic]"]
 }
 ```
